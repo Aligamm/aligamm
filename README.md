@@ -2,7 +2,7 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/Aligamm-000000?style=for-the-badge&labelColor=1a1a2e&color=0f0f0f&logoColor=ffffff" height="28">
+<img src="https://img.shields.io/badge/B95E-000000?style=for-the-badge&labelColor=1a1a2e&color=0f0f0f&logoColor=ffffff" height="28">
 
 <br><br>
 
